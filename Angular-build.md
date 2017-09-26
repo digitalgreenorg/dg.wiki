@@ -1,0 +1,1 @@
+ng build --prod -e=loop --aot --sm -bh=/media/analytics/dist/loop/ -op=dist/loop
