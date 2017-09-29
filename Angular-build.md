@@ -1,1 +1,2 @@
-ng build --prod -e=loop --aot --sm -bh=/media/analytics/dist/loop/ -op=dist/loop
+* To build the dist folder : `ng build --prod -e=loop --aot --sm -bh=/media/analytics/dist/loop/ -op=dist/loop`
+* To keep dist folder when restarting development server : `ng serve --delete-output-path=false`
