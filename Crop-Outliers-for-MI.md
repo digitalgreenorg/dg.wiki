@@ -20,3 +20,7 @@ Steps:
 * **combined_transactions_iteration_data** - filtered where **flag = 5 and Deviation < max_deviation** :- to remove the items where deviation is maximum.
 * **combined_transactions_non_iteration_data** - filtered where **flag = 5 and Deviation = max_deviation** :- No need to iterate over these rows further.
 * Update flag = 4 if remaining quantity < 60 % of Initial Total Quantity.
+
+7. Conditions:
+* If **combined_transactions_iteration_data is not empty** : Repeat step 6.
+* Else if FlagMax and FlagMin value for **['Date', 'Market', 'Crop']** is same and equal to 4 in **combined_transactions_final_data**, then move those rows in **combined_transactions_non_iteration_data** list.
