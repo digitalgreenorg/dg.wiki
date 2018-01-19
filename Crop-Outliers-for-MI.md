@@ -1,4 +1,7 @@
 This explains the algorithm used for removing crop rate outliers from the transactional data collected through LOOP.
+
+***
+
 Steps:
 1. Construct Dataframe with **['Date', 'Aggregator', 'Market', 'Gaddidar', 'Farmer', 'Crop', 'Quantity', 'Price', 'Amount']** as column values after fetching data from database.
 
