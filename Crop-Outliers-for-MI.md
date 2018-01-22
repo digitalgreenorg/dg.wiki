@@ -16,7 +16,7 @@ Steps:
 * Flag = 4: No clue. Try other method. Don't send to MI. 
 * Flag = 5: Iterate.
 
-5. Refer this to raise flags: [here](https://docs.google.com/spreadsheets/d/1EAuhcUiC-XZc4peLoh6vtAlay05X35sQ04amVTN4y_A/edit#gid=0).
+5. Refer this to raise flags: [here](https://docs.google.com/spreadsheets/d/1EAuhcUiC-XZc4peLoh6vtAlay05X35sQ04amVTN4y_A/edit?usp=sharing).
 
 6. Segregate flagged dataframe into multiple list :
 * **combined_transactions_final_data** - filtered where **flag != 5**
