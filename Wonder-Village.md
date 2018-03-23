@@ -4,8 +4,8 @@
 
 ### Possible Issues and possible resolution technique
 1. Loading of Game : 
-   a. Check for graphs api version (alert section of developer option)
-   b. Check for flash support
+* Check for graphs api version (alert section of developer option)
+* Check for flash support
 
 2. URL not found : Check for apache configurations
 
