@@ -7,6 +7,7 @@
 
 
 **Install Elastic Search**
+
 `wget http://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-0.20.2.zip`
 
 `sudo unzip elasticsearch-0.20.2 -d /usr/local/elasticsearch`
