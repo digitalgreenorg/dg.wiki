@@ -31,7 +31,7 @@ Elastic files are present in /usr/local/elasticsearch: `sudo bin/elasticsearch`
 1. Create a file called 'elasticsearch' in /etc/init.d/ folder.
 
 2. Add the following contents to file and save it.
-   `
+   
 #! /bin/sh
 ### BEGIN INIT INFO
 # Provides: elasticsearch
@@ -93,7 +93,7 @@ exit 1
 esac
 
 exit 0
-`
+
 
 3. While in init.d folder , run sudo chmod 755 elasticsearch
 
