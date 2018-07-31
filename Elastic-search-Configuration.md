@@ -43,7 +43,7 @@ Elastic files are present in /usr/local/elasticsearch: `sudo bin/elasticsearch`
 # Description: Starts elasticsearch using start-stop-daemon
 ### END INIT INFO
 
-ES_HOME=/usr/local/elasticsearch/elasticsearch-0.20.2
+ES_HOME=/usr/share/elasticsearch/elasticsearch-0.90.0
 ES_MIN_MEM=256m
 ES_MAX_MEM=1g
 DAEMON=$ES_HOME/bin/elasticsearch
@@ -92,8 +92,7 @@ exit 1
 ;;
 esac
 
-exit 0
-
+exit 0## 
 
 3. While in init.d folder , run sudo chmod 755 elasticsearch
 
