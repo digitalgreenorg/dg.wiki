@@ -6,10 +6,6 @@
 
 `sudo apt-get install openjdk-7-jdk`
 
-`export JAVA_HOME=/usr/lib/jvm/java-6-amd64`
-
-`export PATH=$PATH :/usr/lib/jvm/java-6-amd64/bin`
-
 
 **Install Elastic Search**
 
