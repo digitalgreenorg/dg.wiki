@@ -9,3 +9,4 @@
 4. Next, on the command line, source the file:
 `$ source ~/.bash_profile`
 5. Your python basic setup is done, Check using `$python2 -V` & `$ pip -V`
+6. Install Virtualenv `pip install virtualenv`
