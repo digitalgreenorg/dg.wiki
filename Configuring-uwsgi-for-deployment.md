@@ -1,0 +1,1 @@
+uwsgi --chdir=/home/ubuntu/code/dg/ --module=dg.wsgi:application --env DJANGO_SETTINGS_MODULE=dg.settings --master --pidfile=/home/ubuntu/code/dg/dg_prod-master.pid --socket=/home/ubuntu/code/dg/dg_prod.sock --process=4 --harakiri=1500 --max-requests=10000 --vacuum --home=/home/ubuntu/.virtualenv/dg_prod/ --daemonize=/var/log/dg_prod.log
